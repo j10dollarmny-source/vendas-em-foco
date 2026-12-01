@@ -29,4 +29,4 @@ use the editor.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
 
-- Metric formulas live in src/lib/metrics.ts with tests in src/test/metrics.test.ts — single source for revenue/CPA/ROAS.
+- Attribution, Cakto signature check and report math live in src/lib/attribution.ts, tested in src/test/attribution.test.ts — single source for these rules.

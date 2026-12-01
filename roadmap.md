@@ -1,2 +1,5 @@
-- [ ] Receber vendas da Cakto automaticamente (webhook) e ligar às UTMs
-- [ ] Salvar dados de forma permanente
+- [ ] Tela de login (email + Google)
+- [ ] Conexão Meta Ads (OAuth, conta, sincronização, botão atualizar, sincronização automática) — precisa do App ID e App Secret da Meta
+- [ ] Webhook Cakto (rota, chave secreta, eventos)
+- [ ] Script UTM para a página de vendas
+- [ ] Dashboard e página de integrações com dados reais
