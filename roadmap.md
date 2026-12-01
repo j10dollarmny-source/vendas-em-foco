@@ -1,0 +1,2 @@
+- [ ] Receber vendas da Cakto automaticamente (webhook) e ligar às UTMs
+- [ ] Salvar dados de forma permanente
